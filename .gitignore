@@ -1,0 +1,35 @@
+# Xcode
+DerivedData/
+build/
+Build/
+*.xcuserstate
+*.xcscmblueprint
+
+# User-specific Xcode files
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+/.build/
+/Packages/
+Package.pins
+
+# CocoaPods (optional)
+/Pods/
+
+# Carthage (optional)
+/Carthage/Build/
+
+# Fastlane (optional)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Archives
+*.xcarchive
